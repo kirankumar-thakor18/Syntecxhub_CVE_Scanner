@@ -1,0 +1,47 @@
+[
+  {
+    "cve_id": "CVE-2021-41773",
+    "product": "apache",
+    "affected_versions": ["2.4.49"],
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "description": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49.",
+    "triage_note": "Verify if CGI/mod_alias is enabled and confirm package is not backport-patched by OS vendor."
+  },
+  {
+    "cve_id": "CVE-2021-42013",
+    "product": "apache",
+    "affected_versions": ["2.4.49", "2.4.50"],
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "description": "Incomplete fix for CVE-2021-41773 allowing path traversal and RCE when mod_cgi is enabled.",
+    "triage_note": "Immediate upgrade to 2.4.51+ required; check access logs for encoded dot-segments (%2e)."
+  },
+  {
+    "cve_id": "CVE-2024-6387",
+    "product": "openssh",
+    "affected_versions": ["8.5p1", "8.6p1", "8.7p1", "8.8p1", "8.9p1", "9.0p1", "9.1p1", "9.2p1", "9.3p1", "9.4p1", "9.5p1", "9.6p1", "9.7p1"],
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "description": "regreSSHion: Signal handler race condition in OpenSSH server (sshd) on glibc-based Linux systems.",
+    "triage_note": "Check Linux distro backports (Ubuntu/Debian/RHEL often patch without bumping banner version)."
+  },
+  {
+    "cve_id": "CVE-2011-2523",
+    "product": "vsftpd",
+    "affected_versions": ["2.3.4"],
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "description": "vsftpd 2.3.4 compromised source archive contained a backdoor opening a shell on port 6200.",
+    "triage_note": "Verify binary checksum and check for unauthorized listeners on TCP/6200."
+  },
+  {
+    "cve_id": "CVE-2021-23017",
+    "product": "nginx",
+    "affected_versions": ["1.18.0", "1.19.0", "1.20.0"],
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "description": "1-byte memory overwrite in NGINX DNS resolver when processing crafted DNS responses.",
+    "triage_note": "Only exploitable if the 'resolver' directive is explicitly configured in nginx.conf."
+  }
+]

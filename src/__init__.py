@@ -1,0 +1,1 @@
+"""Syntecxhub Vulnerability / CVE Scanner package."""
